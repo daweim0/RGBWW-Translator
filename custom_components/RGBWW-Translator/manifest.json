@@ -1,7 +1,7 @@
 {
   "domain": "rgbww_translator",
   "name": "RGBWW-Translator",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "codeowners": [],
   "dependencies": ["light"],
   "documentation": "https://www.example.com",
